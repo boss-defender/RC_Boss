@@ -1,5 +1,5 @@
 <details>
-  <summary><b>✨ New version-8.1</b></summary>
+  <summary><b>✨ New version-8.2</b></summary>
   <br>
   
 > **Some upex related features added, you can upex on multiple/all sessions, great for ransom attack on multiple victim at same time** 🌐
@@ -8,7 +8,9 @@
 
 > **Time complexity improved**
 
-> **You can read them : Extra/ upload-new-feature.txt & upex-more-new-feature.txt & time_complexity_task.txt**
+> **Search feature added**
+
+> **You can read them : Extra/ upload-new-feature.txt & upex-more-new-feature.txt & time_complexity_task.txt & search_new_feature.txt**
 
 > **some bugs fixed & so on**
 
